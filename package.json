@@ -1,0 +1,54 @@
+{
+  "name": "pi-skills-over-mcp",
+  "version": "0.1.0",
+  "description": "MCP-served Agent Skills (SEP-2640) as native pi skills: namespaced, verified, and loaded lazily on /skill:name or read.",
+  "license": "MIT",
+  "author": "SHYXIN",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "files": [
+    "index.ts",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-strip-types --test --test-concurrency=1 test/skills.test.ts test/config.test.ts test/extension.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SHYXIN/pi-skills-over-mcp.git"
+  },
+  "homepage": "https://github.com/SHYXIN/pi-skills-over-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/SHYXIN/pi-skills-over-mcp/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "mcp",
+    "skills",
+    "sep-2640",
+    "agent-skills"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "dependencies": {
+    "@earendil-works/pi-mcp": "1.12.0",
+    "yaml": "^2.9.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.12.0",
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3"
+  }
+}
